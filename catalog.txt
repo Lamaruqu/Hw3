@@ -1,0 +1,4 @@
+Clean Architecture:Robert Martin:9780134494166:5
+Clean Code:Robert Martin:9780132350884:3
+Design Patterns:GoF:9780201633610:4
+Effective Java:Joshua Bloch:9780134685991:5
